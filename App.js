@@ -1,6 +1,6 @@
 import React from 'react';
 import {SafeAreaView,View,Text,StyleSheet,Linking,Pressable} from 'react-native';
 import {WebView} from 'react-native-webview';
-const SITE_URL='https://YOUR-DEPLOYED-COLLEGE-BOOKS-SITE.example';
+const SITE_URL='https://collegebooks26.pythonanywhere.com/dashboard/users/';
 export default function App(){if(SITE_URL.includes('YOUR-DEPLOYED'))return <SafeAreaView style={s.root}><View style={s.card}><Text style={s.title}>كتب الكلية</Text><Text style={s.msg}>التطبيق جاهز للبناء، لكن يلزم رابط الموقع المنشور حتى يعرض النظام الحقيقي ويعمل تسجيل الدخول والطلبات.</Text><Pressable style={s.btn} onPress={()=>Linking.openURL('https://github.com/ammahmoudmokhtar2008-beep/-')}><Text style={s.btnt}>مستودع التطبيق</Text></Pressable></View></SafeAreaView>;return <SafeAreaView style={s.root}><WebView source={{uri:SITE_URL}} javaScriptEnabled domStorageEnabled/></SafeAreaView>}
 const s=StyleSheet.create({root:{flex:1,backgroundColor:'#f4f7fb'},card:{margin:24,marginTop:80,padding:24,backgroundColor:'white',borderRadius:20,elevation:4},title:{fontSize:28,fontWeight:'bold',textAlign:'center',color:'#12345a'},msg:{fontSize:17,lineHeight:28,textAlign:'center',marginVertical:20,color:'#334155'},btn:{backgroundColor:'#12345a',padding:14,borderRadius:12},btnt:{color:'white',textAlign:'center',fontWeight:'bold'}});
